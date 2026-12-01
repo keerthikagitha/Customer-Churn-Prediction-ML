@@ -34,6 +34,3 @@ To identify customers who are likely to leave the company and help businesses im
 
 ## Conclusion
 This project uses Machine Learning to predict customer churn. It helps identify customers who may leave the company and supports businesses in making better customer retention decisions.
-
-## Author
-Keerthi Kagitha
