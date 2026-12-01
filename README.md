@@ -1,6 +1,8 @@
 # Customer-Churn-Prediction-ML
 Customer Churn Prediction using Machine Learning and Random Forest Classifier.
 
+# Customer Churn Prediction Using Machine Learning
+
 ## Project Overview
 This project predicts whether a customer is likely to leave a telecom company using Machine Learning.
 
